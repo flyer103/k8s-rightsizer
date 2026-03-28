@@ -182,9 +182,8 @@ make build
 
 ## 支持
 
-- 📧 邮箱: [your-email]
-- 💬 Twitter: [@your-twitter]
-- 📖 文档: [link]
+- 📧 邮箱: flyer103@gmail.com
+- 💬 Twitter: [@flyer103](https://twitter.com/flyer103)
 - 🐛 问题: [GitHub Issues](https://github.com/flyer103/k8s-rightsizer/issues)
 
 ## 致谢
